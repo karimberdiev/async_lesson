@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestaurantConsoleApp", "RestaurantConsoleApp\RestaurantConsoleApp.csproj", "{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestaurantWebAPI", "RestaurantWebAPI\RestaurantWebAPI.csproj", "{21011088-1CE7-4AB0-9856-8673E44F8784}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestaurantApiClient", "RestaurantApiClient\RestaurantApiClient.csproj", "{128C5A0A-9A23-476A-B875-8D9E6FDBF454}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Debug|x64.Build.0 = Debug|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Debug|x86.Build.0 = Debug|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Release|x64.ActiveCfg = Release|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Release|x64.Build.0 = Release|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Release|x86.ActiveCfg = Release|Any CPU
+		{0C0167FB-88B0-468E-84CB-DB74DADC4FAD}.Release|x86.Build.0 = Release|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Debug|x64.Build.0 = Debug|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Debug|x86.Build.0 = Debug|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Release|x64.ActiveCfg = Release|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Release|x64.Build.0 = Release|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Release|x86.ActiveCfg = Release|Any CPU
+		{21011088-1CE7-4AB0-9856-8673E44F8784}.Release|x86.Build.0 = Release|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Debug|x64.Build.0 = Debug|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Debug|x86.Build.0 = Debug|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Release|Any CPU.Build.0 = Release|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Release|x64.ActiveCfg = Release|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Release|x64.Build.0 = Release|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Release|x86.ActiveCfg = Release|Any CPU
+		{128C5A0A-9A23-476A-B875-8D9E6FDBF454}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

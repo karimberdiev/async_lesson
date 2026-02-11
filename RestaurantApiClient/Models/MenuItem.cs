@@ -1,0 +1,28 @@
+namespace RestaurantApiClient.Models;
+
+public class MenuItem
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = "";
+    public string Description { get; set; } = "";
+    public decimal Price { get; set; }
+    public string Category { get; set; } = "";
+    public bool IsAvailable { get; set; }
+    public DateTime CreatedAt { get; set; }
+}
+
+public class CreateMenuItemRequest
+{
+    public string Name { get; set; } = "";
+    public string Description { get; set; } = "";
+    public decimal Price { get; set; }
+    public string Category { get; set; } = "";
+}
+
+public class ApiResponse<T>
+{
+    public bool Success { get; set; }
+    public T? Data { get; set; }
+    public int Count { get; set; }
+    public string? Message { get; set; }
+}
